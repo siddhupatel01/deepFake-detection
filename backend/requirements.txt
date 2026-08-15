@@ -1,0 +1,20 @@
+# Smart Real-Time Deepfake Detection and Digital Media Authentication System
+# FastAPI Backend Architecture
+
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.0
+python-multipart==0.0.20
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+numpy==1.26.4
+pillow==11.0.0
+opencv-python-headless==4.10.0.84
+scikit-learn==1.6.0
+scipy==1.14.1
+torch==2.5.1
+torchvision==0.20.1
+pytest==8.3.4
+httpx==0.28.1
+python-jose[cryptography]==3.3.0

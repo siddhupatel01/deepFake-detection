@@ -1,0 +1,6 @@
+{
+  "name": "Smart Real-Time Deepfake Detection and Digital Media Authentication System",
+  "description": "Academic final-year project featuring forensic image analysis, media authentication, real-time live webcam analysis, and extensible ML inference pipeline.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
